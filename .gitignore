@@ -19,3 +19,5 @@
 *.zip
 
 system/
+config.bat
+node_modules
